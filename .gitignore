@@ -1,3 +1,11 @@
 .env
-contagem.db
+.venv/
 __pycache__/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+health.json
+health.json.tmp
+data/
+.pytest_cache/
